@@ -44,7 +44,8 @@ https://github.com/brunodev85/winlator/releases/tag/v11.3.0
 - next click on the plus icon + in the top right and create a container
 - click on the 3 dots on the container tab and select `Edit`
 - set the container options in win components tab  to `builtin(wine)`
-- 
+- next launch the container to install the Game/Program
+- locate the installer .exe and double tap to install wait for the Game/Program to install
 - Go back to winlator main screen tap on the hamburger icon in the top left and select `Shortcuts`
 - select the 3 dot icon of Game/Program, select the `Settings`, in the `win components` set all in that tab to `builtin(wine)`
 - launch the Game/Program with the `Play` icon
