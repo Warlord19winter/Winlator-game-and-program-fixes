@@ -31,22 +31,22 @@ https://www.samsungmobilepress.com/media-assets/galaxy-s24-ultra?tab=specs
 
 ## Quick start
 
-Install Winlator first — these are tested on Winlator.
+Install Winlator first by download the apk here
 
-Install your game inside Winlator from its own setup .exe, then:
+https://github.com/brunodev85/winlator/releases/tag/v11.3.0
 
-- open the game's folder in this repo
-- copy the listed files next to the game's .exe inside Winlator
-- set the container options in tab `win conponents` to `builtin(wine)`
+- then navigate to the freshly downloaded apk and tap to install
+- if the message of "This app might be harmful" just ignore and tap to install
+- open winlator, winlator might ask to use storage grant winlator access winlator will setup its internal files
+- next click on the plus icon + in the top right and create a container
+- click on the 3 dots on the container tab and select `Edit`
+- set the container options in win components tab  to `builtin(wine)`
 - Go back to winlator main screen tap on the hamburger icon in the top left and select `Shortcuts`
-- select the 3 dot icon, select the `Settings`, in the `win components` set all in that tab to `builtin(wine)`
-- launch the Game/Program with 
 
-## How the fixes are laid out
 
-Each game gets its own folder. Inside is a short README — the problem, the
-exact fix and the Winlator settings — plus any config files you drop in,
-like a tuned ddraw.ini.
+- select the 3 dot icon of Game/Program, select the `Settings`, in the `win components` set all in that tab to `builtin(wine)`
+- launch the Game/Program with the `Play` icon
+
 
 ## Applying a fix
 
@@ -78,20 +78,5 @@ it uses:
 - **DXVK over WineD3D.** For Direct3D games, DXVK (D3D to Vulkan to Turnip)
   is usually faster than WineD3D (D3D to OpenGL to Gladio). Switch the
   container's DX wrapper to DXVK.
-- **DLL overrides.** Telling Wine to load a native DLL over its own builtin
-  is how a dropped-in wrapper actually gets used.
 - **Container settings.** Graphics driver, screen size and audio, set per
   game.
-
-## Known rough edges
-
-- Performance — the game runs as x86 under box64, so heavy titles lag. Cap
-  the frame rate in the wrapper config and pin the big cores in the
-  container.
-- Controllers are unreliable — SDL's joystick subsystem wants udev, which
-  Android does not expose. Same problem as native games.
-- Audio — the container's audio driver matters; ALSA often finds no card,
-  so try the other drivers if a game is silent.
-- DirectDraw games need the ddraw override set to native, or Wine loads its
-  own ddraw and the black screen stays.
-- Some retail discs check for the CD. GOG versions avoid that.
