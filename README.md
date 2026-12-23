@@ -38,7 +38,7 @@ Install Winlator first by download the apk here
 
 https://github.com/brunodev85/winlator/releases/tag/v11.3.0
 
-- then navigate to the freshly downloaded apk and tap to install
+- then navigate to the downloaded apk and tap to install
 - if the message of "This app might be harmful" just ignore and tap to install
 - open winlator, winlator might ask to use storage grant winlator access winlator will setup its internal files
 - next click on the plus icon + in the top right and create a container
