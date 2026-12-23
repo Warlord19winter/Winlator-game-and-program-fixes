@@ -62,4 +62,4 @@ Drive D: is the downloads folder
 
 the game book worm adventure is located here
 
-Drive C:/Programs(x86)/PopCap Games/BookWorm Adventure Deluxe
+Drive C:\Programs(x86)\PopCap Games\BookWorm Adventure Deluxe
