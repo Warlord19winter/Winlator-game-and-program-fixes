@@ -1,5 +1,6 @@
 ## Updates for this repo
 
+rough guide for now
 added the bookworm adventures deluxe fix
 
 ## You supply your own game files
