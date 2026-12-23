@@ -11,7 +11,7 @@ game's folder says what it needs and where it goes.
 
 # Winlator Game Fixes
 
-# Getting stubborn Windows games running on Winlator
+# Getting Windows games running on Winlator
 
 Per-game fixes for Windows games on Winlator on Android — black screen
 fixes, DLL wrappers and container settings that work on Adreno and Turnip.
@@ -21,11 +21,8 @@ fixes, DLL wrappers and container settings that work on Adreno and Turnip.
 | Device | Cpu | Gpu | Ram | Storage | FPS |
 |---|---|---|---|---|---|
 | S24 Ultra | Snapdragon 8 Gen 3 | Adreno 750 | 12GB | 256GB |  |
-| Red Magic 9 Pro | Snapdragon 8 Gen 3 | Adreno 750 | 12GB | 256GB |  |
 
 links to specs for phones
-
-https://global.redmagic.gg/pages/redmagic-9-pro-specs
 
 https://www.samsungmobilepress.com/media-assets/galaxy-s24-ultra?tab=specs
 
@@ -41,9 +38,8 @@ https://github.com/brunodev85/winlator/releases/tag/v11.3.0
 - next click on the plus icon + in the top right and create a container
 - click on the 3 dots on the container tab and select `Edit`
 - set the container options in win components tab  to `builtin(wine)`
+- 
 - Go back to winlator main screen tap on the hamburger icon in the top left and select `Shortcuts`
-
-
 - select the 3 dot icon of Game/Program, select the `Settings`, in the `win components` set all in that tab to `builtin(wine)`
 - launch the Game/Program with the `Play` icon
 
