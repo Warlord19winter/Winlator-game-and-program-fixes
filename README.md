@@ -16,6 +16,12 @@ game's folder says what it needs and where it goes.
 Per-game fixes for Windows games on Winlator on Android — black screen
 fixes, DLL wrappers and container settings that work on Adreno and Turnip.
 
+**Games**
+
+| Game | Problem | Fix |
+|---|---|---|
+| `BookWorm Adventures Deluxe` | DirectDraw black screen | `cnc-ddraw + tuned ddraw.ini` |
+
 ## Tested Devices
 
 | Device | Cpu | Gpu | Ram | Storage | FPS |
@@ -53,14 +59,6 @@ Most fixes are the same shape:
   native, so Wine uses the dropped-in DLL instead of its own
 - set the graphics and screen options it names
 - launch from Winlator
-
-## What's here
-
-**Games**
-
-| Game | Problem | Fix |
-|---|---|---|
-| `BookWorm Adventures Deluxe` | DirectDraw black screen | `cnc-ddraw + tuned ddraw.ini` |
 
 ## The common fixes
 
