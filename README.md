@@ -51,27 +51,6 @@ https://github.com/brunodev85/winlator/releases/tag/v11.3.0
 - launch the Game/Program with the `Play` icon
 
 
-## Applying a fix
+## Applying the fixes to Game/Programs
 
-Most fixes are the same shape:
-
-- copy the fix files next to the game's .exe inside Winlator's drive
-- in the container settings, set any DLL override the README lists to
-  native, so Wine uses the dropped-in DLL instead of its own
-- set the graphics and screen options it names
-- launch from Winlator
-
-## The common fixes
-
-A few fixes cover most old Windows games, and each game's README says which
-it uses:
-
-- **cnc-ddraw.** Old 2D games render through DirectDraw, which Wine chokes
-  on, so the screen goes black. cnc-ddraw is a drop-in ddraw.dll that
-  re-implements DirectDraw on OpenGL — drop it next to the .exe and set the
-  ddraw override to native. https://github.com/FunkyFr3sh/cnc-ddraw
-- **DXVK over WineD3D.** For Direct3D games, DXVK (D3D to Vulkan to Turnip)
-  is usually faster than WineD3D (D3D to OpenGL to Gladio). Switch the
-  container's DX wrapper to DXVK.
-- **Container settings.** Graphics driver, screen size and audio, set per
-  game.
+- locate the dll files that downloads and move them to the folder with the .exe that starts the Game/Program
