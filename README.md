@@ -56,3 +56,10 @@ https://github.com/brunodev85/winlator/releases/tag/v11.3.0
 ## Applying the fixes to Game/Programs
 
 - locate the dll files that downloads and move them to the folder with the .exe that starts the Game/Program
+
+the location of the Game/Program should be in D: drive in winlator file explorer
+Drive D: is the downloads folder
+
+the game book worm adventure is located here
+
+Drive C:/Programs(x86)/PopCap Games/BookWorm Adventure Deluxe
