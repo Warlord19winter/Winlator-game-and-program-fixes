@@ -32,7 +32,7 @@ links to specs for phones
 
 https://www.samsungmobilepress.com/media-assets/galaxy-s24-ultra?tab=specs
 
-## Quick start
+## start of setup
 
 Install Winlator first by download the apk here
 
