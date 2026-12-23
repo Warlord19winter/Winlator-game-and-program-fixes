@@ -31,14 +31,14 @@ https://www.samsungmobilepress.com/media-assets/galaxy-s24-ultra?tab=specs
 
 ## Quick start
 
-Install Winlator first — these are tested on Winlator Cmod.
+Install Winlator first — these are tested on Winlator.
 
 Install your game inside Winlator from its own setup .exe, then:
 
 - open the game's folder in this repo
 - copy the listed files next to the game's .exe inside Winlator
-- set the container options the game's README names
-- launch
+- set the container options in tab `win conponents`
+- launch the Game/Program
 
 ## How the fixes are laid out
 
