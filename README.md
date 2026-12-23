@@ -37,8 +37,10 @@ Install your game inside Winlator from its own setup .exe, then:
 
 - open the game's folder in this repo
 - copy the listed files next to the game's .exe inside Winlator
-- set the container options in tab `win conponents`
-- launch the Game/Program
+- set the container options in tab `win conponents` to `builtin(wine)`
+- Go back to winlator main screen tap on the hamburger icon in the top left and select `Shortcuts`
+- select the 3 dot icon, select the `Settings`, in the `win components` set all in that tab to `builtin(wine)`
+- launch the Game/Program with 
 
 ## How the fixes are laid out
 
